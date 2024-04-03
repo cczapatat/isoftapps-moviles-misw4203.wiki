@@ -1,8 +1,9 @@
 ----------
    ### Inception
    * [Contrato](Contrato-de-Trabajo)
-   * [Franja Horaria]()
+   * [Franja De Reunion](Franja-De-Reunion)
    * [Backlog de Producto](Backlog-de-Producto)
+   * [Wireframe Navegable](Wireframe-Navegable)
 ----------
    ### Sprint 1
    #### 
