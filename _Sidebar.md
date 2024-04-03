@@ -1,6 +1,6 @@
 ----------
    ### Inception
-   * [Contrato](Contrato de Trabajo)
+   * [Contrato](Contrato-de-Trabajo)
    * [Franja Horaria]()
    * [Planeacion](Planeacion)
 ----------
