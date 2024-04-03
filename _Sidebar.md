@@ -1,7 +1,6 @@
 ----------
    ### Inception
-   * [Contrato](Contrato-de-Trabajo)
-   * [Franja De Reunion](Franja-De-Reunion)
+   * [Contrato de Trabajo](Contrato-de-Trabajo)
    * [Backlog de Producto](Backlog-de-Producto)
    * [Wireframe Navegable](Wireframe-Navegable)
 ----------
