@@ -2,7 +2,7 @@
    ### Inception
    * [Contrato](Contrato-de-Trabajo)
    * [Franja Horaria]()
-   * [Planeacion](Planeacion)
+   * [Backlog de Producto](Backlog-de-Producto)
 ----------
    ### Sprint 1
    #### 
