@@ -11,5 +11,9 @@ XX
 |3| Cristian Eduardo Parada Criales | Scrum Master, Developer | c.paradac@uniandes.edu.co|
 |4| Cristian Zapata Torres |Developer| c.zapatat@uniandes.edu.co|
 
+# Link del Tablero
+[Tablero de Seguimiento](https://github.com/users/cczapatat/projects/1)
+
+
 # Link de la Aplicacion
 [Backend Vinilos]()
