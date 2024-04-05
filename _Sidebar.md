@@ -1,6 +1,7 @@
 ----------
    ### Inception
    * [Contrato de Trabajo](Contrato-de-Trabajo)
+   * [Franja de Reunion Semana 1 - Planeacion](Inception-Planeacion-Semana-1)
    * [Backlog de Producto](Backlog-de-Producto)
    * [Wireframe Navegable](Wireframe-Navegable)
 ----------
