@@ -2,7 +2,7 @@
 Vinilos
 ***
 # Grupo
-XX
+08
 ***
 # Equipo de Desarrollo
 | **Integrantes** | **Nombre** | **Rol** | **Correo**|
