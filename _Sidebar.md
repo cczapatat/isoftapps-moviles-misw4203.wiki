@@ -6,6 +6,8 @@
    * [Wireframe Navegable](Wireframe-Navegable)
 ----------
    ### Sprint 1
+   * [Retrospectiva Inception](Retrospectiva-Inception)
+   * [Semana 3 Planeacion](Sprint-1-Semana-3-Planeacion)
    #### 
 ----------
    ### Sprint 2
