@@ -7,7 +7,7 @@
 ----------
    ### Sprint 1
    * [Retrospectiva Inception](Retrospectiva-Inception)
-   * [Sprint 1 Planeacion](Sprint-1-Planeacion)
+   * [Sprint 1 Planeacion](Sprint-1-Planeación)
    #### 
 ----------
    ### Sprint 2
