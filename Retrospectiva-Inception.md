@@ -1,0 +1,3 @@
+# Retrospectiva Inception
+----------
+Para ver el video de la retrospectiva de la iteración de inception realizada por parte del equipo, por favor dirigirse al siguiente [enlace](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/EQR3jph7B49GtBse5dbNupoB3HQ1oW-B72qdVrqT6hHbpA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dr6Da4)
