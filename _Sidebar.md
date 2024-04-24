@@ -8,7 +8,7 @@
    ### Sprint 1
    * [Retrospectiva Inception](Retrospectiva-Inception)
    * [Sprint 1 Planeacion](Sprint-1-Planeación)
-   * Diseño Arquitectonico
+   * [Diseño Arquitectonico] (Diseño-Arquitectonico)
    * [Estrategia de Pruebas](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15054717/EstrategiaDePruebasSprint1.pdf)
 
    #### 
