@@ -1,6 +1,8 @@
 ## Inventario de Pruebas
 
 [Link](https://uniandes-my.sharepoint.com/:x:/g/personal/c_paradac_uniandes_edu_co/EVMeMlWtyMhDllfMhRSIQSQBCQ2y8QtmdT9m4daxcACyJg?e=MVoTjp)
+[inventario-pruebas-exploratorias.pdf](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15140081/inventario-pruebas-exploratorias.pdf)
+
 
 ## Pruebas con Expresso
 
