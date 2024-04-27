@@ -15,10 +15,11 @@ Vinilos
 # Link del Tablero
 [Tablero de Seguimiento](https://github.com/users/cczapatat/projects/1)
 
-
-
-
 ***
 # Link de la Aplicacion
 [Backend Vinilos]()
 ***
+
+# Estrategia de Pruebas
+[EstrategiaDePruebasSprint1.pdf](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15136254/EstrategiaDePruebasSprint1.pdf)
+
