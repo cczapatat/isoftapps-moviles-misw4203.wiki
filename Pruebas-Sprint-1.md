@@ -16,6 +16,8 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_paradac_uniandes_edu_co/EVzrJ5hIH5VPpLlA8RCHlFYBowZiabUr08F2vO1wWmnVeA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TPCj78)
 * Login, Ver listado albumes, Filtrar por nombre de album vacio
 * * [Video](https://youtu.be/pgIDTkBZ9Qc)
+* Login, Ver listado albumes, Filtrar por nombre de album vacio
+* * [Video](https://youtu.be/pgIDTkBZ9Qc)
 * Login, Buscar allbum Texto Largo
 * * [Video](https://youtu.be/062jjufUmmE)
 * * [Issue](https://github.com/cczapatat/isoftapps-moviles-misw4203/issues/71)
