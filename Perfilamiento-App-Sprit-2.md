@@ -10,6 +10,8 @@
 
 ### Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
 #### HU-01
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/485b1c1d-7573-41a4-858c-ad5e65d53cda)
+
 #### HU-02
 
 ### Dispositivo xxx
