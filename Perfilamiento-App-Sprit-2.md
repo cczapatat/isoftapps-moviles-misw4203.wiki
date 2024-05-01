@@ -4,20 +4,26 @@
 
 ### Dispositivo Xiaomi M2102J20SG - Xioami Poco X3 Pro. Android 12
 #### HU-01
+CPU Max 26%
+Memoria Max 173MB
+Memoria Min 78MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/928b6342-561f-49d1-9f75-ecd04de07472)
 #### HU-02
+CPU Max 21%
+Memoria Max 193MB
+Memoria Min 93MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/3149e171-6b70-412a-8fce-c7e08e2c7b0b)
 
 ### Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
 #### HU-01
 CPU Max 30%
-Memoria Max 208 MB
+Memoria Max 208MB
 Memoria Min 125MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/485b1c1d-7573-41a4-858c-ad5e65d53cda)
 
 #### HU-02
 CPU Max 25%
-Memoria Max 184 MB
+Memoria Max 184MB
 Memoria Min 120MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/7ecdd1ae-dcb9-4475-b786-2a9ad705532e)
 
