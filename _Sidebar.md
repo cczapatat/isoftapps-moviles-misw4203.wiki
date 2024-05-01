@@ -15,6 +15,14 @@
    #### 
 ----------
    ### Sprint 2
+   * [Retrospectiva Sprint 1]()
+   * [Sprint 2 Planeacion]()
+   * [Diseño Arquitectonico]()
+   * [Estrategia de Pruebas]()
+   * [Pruebas Sprint 2]()
+   * [APK Sprint 2]()
+   * [Micro-Optimizaciones]()
+   * [Perfilamiento App]()
    #### 
 ----------
    ### Sprint 3
