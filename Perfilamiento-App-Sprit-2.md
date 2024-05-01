@@ -8,7 +8,7 @@
 #### HU-02
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/3149e171-6b70-412a-8fce-c7e08e2c7b0b)
 
-### Dispositivo xxx
+### Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
 #### HU-01
 #### HU-02
 
