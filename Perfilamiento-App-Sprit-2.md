@@ -10,9 +10,15 @@
 
 ### Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
 #### HU-01
+CPU Max 30%
+Memoria Max 208 MB
+Memoria Min 125MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/485b1c1d-7573-41a4-858c-ad5e65d53cda)
 
 #### HU-02
+CPU Max 25%
+Memoria Max 184 MB
+Memoria Min 120MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/7ecdd1ae-dcb9-4475-b786-2a9ad705532e)
 
 ### Dispositivo xxx
