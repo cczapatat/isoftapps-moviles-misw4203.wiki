@@ -35,6 +35,11 @@ Memoria Min 56MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/3dde226c-a618-4d85-a4ca-6eeaf6dc2d96)
 
 #### HU-02
+CPU Max 77%
+Memoria Max 100MB
+Memoria Min 30MB
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/49359fd5-f700-452e-bf89-a90c71c11f95)
+
 
 ### Dispositivo xxx
 #### HU-01
