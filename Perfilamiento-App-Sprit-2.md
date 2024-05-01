@@ -41,9 +41,20 @@ Memoria Min 30MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/49359fd5-f700-452e-bf89-a90c71c11f95)
 
 
-### Dispositivo xxx
+### Dispositivo Huawei P30 Pro - Android 10.0
 #### HU-01
+CPU Max 16%
+Memoria Max 152MB
+Memoria Min 54,5MB
+![Screenshot 2024-04-30 at 22 26 03](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/9d3cf680-570e-4e02-83f2-ff651b319c13)
+
+
 #### HU-02
+CPU Max 20%
+Memoria Max 178,7MB
+Memoria Min 50MB
+![Screenshot 2024-04-30 at 22 28 10](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/35918dce-1285-4fbe-a752-612a8e6cdfa4)
+
 
 ### Dispositivo xxx
 #### HU-01
