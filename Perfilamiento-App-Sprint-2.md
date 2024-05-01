@@ -56,8 +56,19 @@ Memoria Min 50MB
 ![Screenshot 2024-04-30 at 22 28 10](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/35918dce-1285-4fbe-a752-612a8e6cdfa4)
 
 
-### Dispositivo xxx
+### Dispositivo Samsung S10 xxx
 #### HU-01
-#### HU-02
+CPU Max 11%
+Memoria Max 172MB
+Memoria Min 57,5MB
 
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/e516171f-2016-446e-8c21-a835758f0625)
+
+
+#### HU-02
+CPU Max 43%
+Memoria Max 185MB
+Memoria Min 42,5MB
+
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/4cf8da32-a566-4615-b904-a444a57a61f7)
 --------
