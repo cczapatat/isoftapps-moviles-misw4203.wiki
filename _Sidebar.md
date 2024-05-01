@@ -15,7 +15,7 @@
    #### 
 ----------
    ### Sprint 2
-   * [Retrospectiva Sprint 1]()
+   * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
    * [Sprint 2 Planeacion](Sprint-2-Planeación)
    * [Diseño Arquitectonico]()
    * [Estrategia de Pruebas]()
