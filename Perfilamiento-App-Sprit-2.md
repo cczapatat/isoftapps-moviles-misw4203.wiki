@@ -27,6 +27,15 @@ Memoria Max 184MB
 Memoria Min 120MB
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/7ecdd1ae-dcb9-4475-b786-2a9ad705532e)
 
+### Dispositivo Samsung SM-A013M - Android 10
+#### HU-01
+CPU Max 61%
+Memoria Max 150MB
+Memoria Min 56MB
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/3dde226c-a618-4d85-a4ca-6eeaf6dc2d96)
+
+#### HU-02
+
 ### Dispositivo xxx
 #### HU-01
 #### HU-02
