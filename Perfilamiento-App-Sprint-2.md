@@ -1,6 +1,6 @@
-# Perfilamiento App Sprit 2
+# Perfilamiento App Sprint 2
 
-## Perfilamiento antes de mejoras/ajustes del sprit 2
+## Perfilamiento antes de mejoras/ajustes del sprint 2
 
 ### Dispositivo Xiaomi M2102J20SG - Xioami Poco X3 Pro. Android 12
 #### HU-01
