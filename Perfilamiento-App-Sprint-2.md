@@ -56,7 +56,7 @@ Memoria Min 50MB
 ![Screenshot 2024-04-30 at 22 28 10](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/35918dce-1285-4fbe-a752-612a8e6cdfa4)
 
 
-### Dispositivo Samsung S10 xxx
+### Dispositivo Samsung S10 - Android 11
 #### HU-01
 CPU Max 11%
 Memoria Max 172MB
