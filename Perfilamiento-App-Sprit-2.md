@@ -2,7 +2,7 @@
 
 ## Perfilamiento antes de mejoras/ajustes del sprit 2
 
-### Dispositivo Xiaomi M2102J20SG - Xioami Poco X3 Pro.
+### Dispositivo Xiaomi M2102J20SG - Xioami Poco X3 Pro. Android 12
 #### HU-01
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/928b6342-561f-49d1-9f75-ecd04de07472)
 #### HU-02
