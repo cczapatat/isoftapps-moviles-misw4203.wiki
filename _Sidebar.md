@@ -19,7 +19,7 @@
    * [Velocidad Sprint 1](Velocidad-Sprint-1)
    * [Sprint 2 Planeacion](Sprint-2-Planeación)
    * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-2)
-   * [Estrategia de Pruebas]()
+   * Estrategia de Pruebas
    * Pruebas Sprint 2
    * [Pre-APK Sprint 2](https://github.com/cczapatat/isoftapps-moviles-misw4203/blob/main/apks/milestones/iteracion2/app-vinislo-pre-entrega-sprint-2.apk)
    * [Micro-Optimizaciones](Micro‐Optimizaciones-Sprint-2)
