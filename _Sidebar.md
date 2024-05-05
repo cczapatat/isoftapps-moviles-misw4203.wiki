@@ -21,7 +21,7 @@
    * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-2)
    * [Estrategia de Pruebas]()
    * Pruebas Sprint 2
-   * [Pre-APK Sprint 2]()
+   * [Pre-APK Sprint 2](https://github.com/cczapatat/isoftapps-moviles-misw4203/blob/main/apks/milestones/iteracion2/app-vinislo-pre-entrega-sprint-2.apk)
    * [Micro-Optimizaciones](Micro‐Optimizaciones-Sprint-2)
    * [Perfilamiento App](Perfilamiento-App-Sprint-2)
    #### 
@@ -32,5 +32,6 @@
    ### Releases
    * [Release/V0.0.1 (Avance Sprint 1)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v0.0.1)
    * [Release/V1.0.0 (Entrega Sprint 1)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v1.0.0)
+   * [Release/v1.0.2 (Avance Sprint 2)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v1.0.2)
    #### 
 ----------
