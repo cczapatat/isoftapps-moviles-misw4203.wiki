@@ -20,7 +20,7 @@
    * [Sprint 2 Planeacion](Sprint-2-Planeación)
    * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-2)
    * [Estrategia de Pruebas]()
-   * [Pruebas Sprint 2](Pruebas-Sprint-2)
+   * Pruebas Sprint 2
    * [APK Sprint 2]()
    * [Micro-Optimizaciones](Micro‐Optimizaciones-Sprint-2)
    * [Perfilamiento App](Perfilamiento-App-Sprint-2)
