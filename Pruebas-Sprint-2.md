@@ -12,4 +12,3 @@ Estás pruebas se construyendo usando Expresso en Android para observar los arch
 Como evidencias de las pruebas manuales se comparten los siguientes enlaces a videos.
 
 * xxx
-* * [Video]()
