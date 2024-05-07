@@ -1,1 +1,17 @@
 # Micro-Optimizaciones Sprint 2
+
+| Evitar re-pintar los menús de navegación, cuando se da click sobre el indice de la vista visible en momento |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/e2e1c6a7-7552-4940-bb0a-6791dcf568ca)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/3e6dd462-c2a8-4968-bd97-4e814d0ba171)</td></tr></tbody></table> |
+
+| Uso de courutinas para solicitudes HTTP |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/3b1ca123-e42d-4b44-a91b-d24038451026)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/758c5ad0-cdc5-4e1c-950c-777e6d04be7d)</td></tr></tbody></table> |
+
+| Eliminación de importaciones no utilizadas |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/781b5ddf-e625-4e98-92d4-e7cb368bf69f)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/c4d503a8-f289-48ca-9511-703db6028b88)</td></tr></tbody></table> |
+
+| Eliminación de varianles sin proposito corto, reemplazables |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/921346e5-2609-42fa-901b-8df5421dc537)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/6d50add8-57e9-467f-8652-11844acb449f)</td></tr></tbody></table> |
