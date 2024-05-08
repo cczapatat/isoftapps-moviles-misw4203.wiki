@@ -30,3 +30,13 @@
 | Declaracion de variables fuera del for loop para getArtists |
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/f1d4c64c-edf7-4643-8dc9-2fa54d2b3c67)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/c698b8d3-1cd6-464f-88db-8359b1008f96)</td></tr></tbody></table> |
+
+| Eliminacion de Import no usados |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>
+![Screenshot 2024-05-07 at 21 38 01](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/62f49bc5-f03f-48f5-a7c1-1f636be7b3c3)</td><td>![Screenshot 2024-05-07 at 21 38 07](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/753a23d5-50d6-4518-acb6-707c4309ee01)</td></tr></tbody></table> |
+
+| Solo filtrar albumes cuando la longitud del Query String es mayor o igual a 3 caracteres |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>
+![Screenshot 2024-05-07 at 21 37 32](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/571631b9-dfe0-4bb2-a9d6-2fdfd8a3cc33)</td><td>![Screenshot 2024-05-07 at 21 37 37](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/df3455ad-84bb-4263-bc10-c3f7c1539a28)</td></tr></tbody></table> |
