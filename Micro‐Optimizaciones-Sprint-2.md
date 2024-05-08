@@ -21,3 +21,8 @@
 | Declaracion de variables fuera del for loop para getAlbums |
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/fb37665d-6fab-47bf-9341-209b76f7081c)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/1062b720-247d-4021-b4fd-e502998efe9e)</td></tr></tbody></table> |
+
+| Declaracion de variables fuera del for loop para getAlbumById |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/c4d988b8-d304-4ccd-a04e-2c27fa2de3e2)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/b75b1542-9d9e-4ced-8b85-adaff780b824)
+</td></tr></tbody></table> |
