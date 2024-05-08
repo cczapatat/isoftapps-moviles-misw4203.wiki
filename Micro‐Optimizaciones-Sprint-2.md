@@ -51,3 +51,7 @@
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/68735935-b600-4db8-a460-097505bc3ddd)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/cd98ccc1-5267-4bad-99ce-e40d15fb054b)</td></tr></tbody></table> |
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/968c3439-70ea-41e5-abc6-f3f49ee3e22f)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/cb28e207-d64a-4d20-81d8-9fd1aac2589d)</td></tr></tbody></table> |
+
+| Uso de cache sobre imagenes - Creación de PicassoWrapper |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td></td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/1ca54e0e-55d7-4388-975c-362275be3542)</td></tr><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/c6f2e0ff-f35b-40b9-8fca-57dabd2d1c06)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/2c2f4423-0246-458e-801c-1a0849df9bc7)</td></tr></tbody></table> |
