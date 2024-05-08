@@ -12,10 +12,10 @@
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/781b5ddf-e625-4e98-92d4-e7cb368bf69f)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/c4d503a8-f289-48ca-9511-703db6028b88)</td></tr></tbody></table> |
 
-| Eliminación de varianles sin proposito corto, reemplazables |
+| Eliminación de variables sin proposito corto, reemplazables |
 |----|
-| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/921346e5-2609-42fa-901b-8df5421dc537)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/6d50add8-57e9-467f-8652-11844acb449f)</td></tr></tbody></table> |
-
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/921346e5-2609-42fa-901b-8df5421dc537)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/6d50add8-57e9-467f-8652-11844acb449f)</td></tr><tr><td></td><td></td></tr><tr><td>
+![Screenshot 2024-05-07 at 21 56 17](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/5b21b02a-d287-4fdf-b50c-a2f73dc82b40)</td><td>![Screenshot 2024-05-07 at 21 56 24](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/ccecf331-5613-4aa0-801c-e0aa67ddea02)</td></tr></tbody></table> |
 
 
 | Declaracion de variables fuera del for loop para getAlbums |
@@ -40,3 +40,8 @@
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>
 ![Screenshot 2024-05-07 at 21 37 32](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/571631b9-dfe0-4bb2-a9d6-2fdfd8a3cc33)</td><td>![Screenshot 2024-05-07 at 21 37 37](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/df3455ad-84bb-4263-bc10-c3f7c1539a28)</td></tr></tbody></table> |
+
+| Solo filtrar artistas cuando la longitud del Query String es mayor o igual a 3 caracteres |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>
+![Screenshot 2024-05-07 at 21 56 48](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/c62d8751-9cee-4ae8-9ddd-f0214874668b)</td><td>![Screenshot 2024-05-07 at 21 56 53](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/9844a0a4-b440-4ab0-a039-b7045f2032d6)</td></tr></tbody></table> |
