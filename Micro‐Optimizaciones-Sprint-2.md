@@ -16,6 +16,7 @@
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/921346e5-2609-42fa-901b-8df5421dc537)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/6d50add8-57e9-467f-8652-11844acb449f)</td></tr><tr><td></td><td></td></tr><tr><td>
 ![Screenshot 2024-05-07 at 21 56 17](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/5b21b02a-d287-4fdf-b50c-a2f73dc82b40)</td><td>![Screenshot 2024-05-07 at 21 56 24](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/ccecf331-5613-4aa0-801c-e0aa67ddea02)</td></tr></tbody></table> |
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/ae7db68d-77c7-44ad-9a3a-77322fced124)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/c7e13e83-4c99-4295-bed4-bdc648a5a2d9)</td></tr></tbody></table> |
 
 
 | Declaracion de variables fuera del for loop para getAlbums |
