@@ -45,3 +45,8 @@
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>
 ![Screenshot 2024-05-07 at 21 56 48](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/c62d8751-9cee-4ae8-9ddd-f0214874668b)</td><td>![Screenshot 2024-05-07 at 21 56 53](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/9844a0a4-b440-4ab0-a039-b7045f2032d6)</td></tr></tbody></table> |
+
+| Se eliminan propiedades de data class no utilizadas en el app |
+|----|
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/68735935-b600-4db8-a460-097505bc3ddd)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/cd98ccc1-5267-4bad-99ce-e40d15fb054b)</td></tr></tbody></table> |
+| <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/968c3439-70ea-41e5-abc6-f3f49ee3e22f)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/cb28e207-d64a-4d20-81d8-9fd1aac2589d)</td></tr></tbody></table> |
