@@ -1,7 +1,6 @@
-## Inventario de Pruebas
+## Inventario de Pruebas - Sprint 2
 
-[Link]()
-
+Link
 
 ## Pruebas con Expresso
 
@@ -11,4 +10,5 @@ Estás pruebas se construyendo usando Expresso en Android para observar los arch
 
 Como evidencias de las pruebas manuales se comparten los siguientes enlaces a videos.
 
-* xxx
+* Login, Ver listado de artistas, Filtrar, seleccionar un item, ver el detalle del item , volver a la lista de artistas, ver listado
+* * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/EbVvYRfbwdFErS5bwL1kyeEBfen_uZpcTNhC-Q1y4-z7Ww?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bKtbYA)
