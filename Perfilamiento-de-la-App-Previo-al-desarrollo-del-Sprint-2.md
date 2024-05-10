@@ -15,40 +15,58 @@ De igual forma para analizar de una mejor manera el performance de la aplicació
 ***
 ## Ejecución del Perfilamiento en Dispositivo Xiaomi M2102J20SG - Xioami Poco X3 Pro. Android 12
 ### HU-01
-CPU Max 26%
-Memoria Max 173MB
-Memoria Min 78MB
+Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 26%
+* **Memoria Máxima consumida:** 173MB
+* **Memoria Mínima consumida:** 78MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/928b6342-561f-49d1-9f75-ecd04de07472)
 ### HU-02
-CPU Max 21%
-Memoria Max 193MB
-Memoria Min 93MB
+Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 21%
+* **Memoria Máxima consumida:** 193B
+* **Memoria Mínima consumida:** 93MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/3149e171-6b70-412a-8fce-c7e08e2c7b0b)
 ***
 ## Ejecución del Perfilamiento en Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
 ### HU-01
-CPU Max 30%
-Memoria Max 208MB
-Memoria Min 125MB
+Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 30%
+* **Memoria Máxima consumida:** 208MB
+* **Memoria Mínima consumida:** 125MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/485b1c1d-7573-41a4-858c-ad5e65d53cda)
 
 ### HU-02
-CPU Max 25%
-Memoria Max 184MB
-Memoria Min 120MB
+Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 16%
+* **Memoria Máxima consumida:** 184MB
+* **Memoria Mínima consumida:** 120MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/7ecdd1ae-dcb9-4475-b786-2a9ad705532e)
 ***
 ## Ejecución del Perfilamiento en Dispositivo Samsung SM-A013M - Android 10
 ### HU-01
-CPU Max 61%
-Memoria Max 150MB
-Memoria Min 56MB
+Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 61%
+* **Memoria Máxima consumida:** 150MB
+* **Memoria Mínima consumida:** 56MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/3dde226c-a618-4d85-a4ca-6eeaf6dc2d96)
 
 ### HU-02
-CPU Max 77%
-Memoria Max 100MB
-Memoria Min 30MB
+Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 77%
+* **Memoria Máxima consumida:** 100MB
+* **Memoria Mínima consumida:** 30MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/49359fd5-f700-452e-bf89-a90c71c11f95)
 ***
 ## Ejecución del Perfilamiento en Dispositivo Huawei P30 Pro - Android 10.0
@@ -62,7 +80,7 @@ A continuación se adjunta una imagen de la ejecución del análisis de perfilam
 
 ![Screenshot 2024-04-30 at 22 26 03](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/9d3cf680-570e-4e02-83f2-ff651b319c13)
 ### HU-02
-Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
+Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
 * **Porcentaje CPU Máximo alcanzado:** 20%
 * **Memoria Máxima consumida:** 178,7MB
 * **Memoria Mínima consumida:** 50MB
@@ -72,11 +90,21 @@ A continuación se adjunta una imagen de la ejecución del análisis de perfilam
 ***
 ## Ejecución del Perfilamiento en Dispositivo Samsung S10 - Android 11
 ### HU-01
-CPU Max 11%
-Memoria Max 172MB
-Memoria Min 57,5MB
+Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 11%
+* **Memoria Máxima consumida:** 172MB
+* **Memoria Mínima consumida:** 57,5MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/e516171f-2016-446e-8c21-a835758f0625)
+
 ### HU-02
+Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 43%
+* **Memoria Máxima consumida:** 185MB
+* **Memoria Mínima consumida:** 42,5MB
+
+A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 CPU Max 43%
 Memoria Max 185MB
 Memoria Min 42,5MB
