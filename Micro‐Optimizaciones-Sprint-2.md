@@ -1,5 +1,11 @@
 # Micro-Optimizaciones Sprint 2
 
+## Micro-Optimizaciones sugeridas por Android Lint
+
+Para visualizar los cambios ir al siguiente enlace de Pull Request: [Enlace](https://github.com/cczapatat/isoftapps-moviles-misw4203/pull/91)
+
+## Micro-Optimizaciones por desarrollador
+
 | Evitar re-pintar los menús de navegación, cuando se da click sobre el indice de la vista visible en momento |
 |----|
 | <table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody><tr><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/e2e1c6a7-7552-4940-bb0a-6791dcf568ca)</td><td>![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/3e6dd462-c2a8-4968-bd97-4e814d0ba171)</td></tr></tbody></table> |
