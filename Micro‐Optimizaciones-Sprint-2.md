@@ -1,8 +1,14 @@
 # Micro-Optimizaciones Sprint 2
+***
+
+***
 
 ## Micro-Optimizaciones sugeridas por Android Lint
 
 Para visualizar los cambios ir al siguiente enlace de Pull Request: [Enlace](https://github.com/cczapatat/isoftapps-moviles-misw4203/pull/91)
+***
+
+***
 
 ## Micro-Optimizaciones por desarrollador
 
