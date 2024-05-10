@@ -155,46 +155,49 @@ A continuación se adjunta una imagen de la ejecución del análisis de perfilam
 ## Ejecución del Perfilamiento en Dispositivo Huawei P30 Pro - Android 10.0
 ### HU-01
 Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 29%
+* **Memoria Máxima consumida:** 140MB
+* **Memoria Mínima consumida:** 54,6MB
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+<img width="1658" alt="Screenshot 2024-05-10 at 05 16 38" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/9a02c2c1-0829-411e-8e14-6466e4d46d5d">
+
 ### HU-02
 Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 17%
+* **Memoria Máxima consumida:** 150,3MB
+* **Memoria Mínima consumida:** 119MB
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+<img width="1660" alt="Screenshot 2024-05-10 at 05 33 53" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/68be1330-898c-4c04-90f8-63fc200139a7">
+
 ### HU-03
 Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 9%
+* **Memoria Máxima consumida:** 165MB
+* **Memoria Mínima consumida:** 160,3MB
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-
-********(Adjuntar imagen)********
+<img width="836" alt="Screenshot 2024-05-10 at 05 49 00" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/0977ee73-41d3-4d8b-8a7d-a8b3bc11653f">
 
 ### HU-04
 Durante la ejecución del análisis de perfilamiento para la HU-04 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 11%
+* **Memoria Máxima consumida:** 180,6MB
+* **Memoria Mínima consumida:** 144,1MB
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+<img width="831" alt="Screenshot 2024-05-10 at 05 49 18" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/c0022e8e-4479-4858-ab73-d4ba64b705dd">
+
 ### HU-07
 Durante la ejecución del análisis de perfilamiento para la HU-07 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 18%
+* **Memoria Máxima consumida:** 177MB
+* **Memoria Mínima consumida:** 128MB
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+<img width="1669" alt="Screenshot 2024-05-10 at 05 51 56" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/4142f18d-7af9-4ec2-ad2b-0be78a65ba1b">
+
 ***
 ## Ejecución del Perfilamiento en Dispositivo Samsung S10 - Android 11
 ### HU-01
@@ -220,8 +223,8 @@ Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispo
 * **Memoria Mínima consumida:** XXX
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-
 ********(Adjuntar imagen)********
+
 
 ### HU-04
 Durante la ejecución del análisis de perfilamiento para la HU-04 en este dispostivo se logró evidenciar lo siguiente:  
