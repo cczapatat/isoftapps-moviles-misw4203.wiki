@@ -1,4 +1,4 @@
-# Perfilamiento de la App Previo al desarrollo del Sprint 2
+# Objetivo
 Realizamos un perfilamiento previo a realizar las mejoras y micro optimizaciones sugeridas en el contenido del curso para las semanas 5 y 6 así como la implementación de las historias de usuario _**HU-04**_, _**HU-05**_, y _**HU-06**_. Por lo tanto, este perfilamiento previo hace un análisis de performance de las historias de usuario **_HU-01_** y **_HU-02_**:
 
 * **HU-01**: Para esta historia de usuario se evalúa el performance de la aplicación haciendo uso de los distintos componentes con los que un usuario puede interactuar cuando ingresa como visitante o coleccionista y selecciona la opción de ver álbumes. Adicional a esto, durante la ejecución de la prueba se interactúa con el buscador de albumes que se tiene en la parte superior de la pantalla con el objetivo de evaluar el performance y el consumo de CPU y Memoria cuando se filtra una lista de álbumes obteniendo como resultado 0 registros, 1 registro y mas de 1 registro. 
