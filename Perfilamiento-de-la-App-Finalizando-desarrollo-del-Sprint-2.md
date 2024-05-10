@@ -242,5 +242,10 @@ Durante la ejecución del análisis de perfilamiento para la HU-07 en este dispo
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ********(Adjuntar imagen)********
+***
+***
+# Conclusiones
+Al hacer un compartivo de la ejecución de este perfilamiento con el [ejecutado previo al desarrollo de este sprint](Perfilamiento-de-la-App-Previo-al-desarrollo-del-Sprint-2), podemos concluir lo siguiente: 
 
---------
+* Para las historias **HU-01** y **HU-02** en general se puede observar una mejora significativa en cuanto al consumo de memoria que realiza la aplicacion durante su ejecucion tener un consumo de recursos estables y no tan oscilante. Consideramos que esto se debe prinipalmente a las micro optimizaciones realizadas para el manejo de caché de imagenes y evitar un consumo reiterativo del backend. 
+
