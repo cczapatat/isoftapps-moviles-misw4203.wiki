@@ -96,7 +96,9 @@ Durante la ejecución del análisis de perfilamiento para la HU-04 en este dispo
 * **Memoria Mínima consumida:** 84mb
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/05d67438-b6a1-46a2-9ffc-ef97454ed119)
+
+
 ### HU-07
 Durante la ejecución del análisis de perfilamiento para la HU-07 en este dispostivo se logró evidenciar lo siguiente:  
 * **Porcentaje CPU Máximo alcanzado:** 18%
