@@ -23,7 +23,7 @@
    * [Pruebas Sprint 2](Pruebas-Sprint-2)
    * [Pre-APK Sprint 2](https://github.com/cczapatat/isoftapps-moviles-misw4203/blob/main/apks/milestones/iteracion2/app-vinislo-pre-entrega-sprint-2.apk)
    * [Micro-Optimizaciones](Micro‐Optimizaciones-Sprint-2)
-   * [Perfilamiento Inicial de App](Perfilamiento-Previo-de-la-App-Previo-al-desarrollo-del-Sprint-2)
+   * [Perfilamiento Inicial de App](Perfilamiento-de-la-App-Previo-al-desarrollo-del-Sprint-2)
    * [Perfilamiento Final de la APP](Perfilamiento-de-la-App-Finalizando-desarrollo-del-Sprint-2)
    #### 
 ----------
