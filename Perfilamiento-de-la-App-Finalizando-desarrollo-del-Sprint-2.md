@@ -284,3 +284,5 @@ Al hacer un compartivo de la ejecución de este perfilamiento con el [ejecutado 
 
 * Para las historias **HU-07** que se desarrollo incluyendo las micro optimizaciones de forma directa, se evidencia un uso de cpu bajo y un consumo de memoria estable por ejemplo  para el dispositivo Samsung SM-A013M alrededor de 70mb , presentando un pico máximo de 74mb. La pantalla de agregar album se enfoca en unicamente recibir datos para almacenarlos como un nuevo album, sin embargo, la ejecución de la aplicación en esta pantalla es bastante estable y utiliza pocos recursos.
 
+* Para todas las Hus del release 2, no se observa que la aplicación falle por errores de falta de memoria o se quede esperando por peticiones de red.
+
