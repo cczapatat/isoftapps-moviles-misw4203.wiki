@@ -16,3 +16,6 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * Login, ver listado de albumes, seleccionar primer album, ver detalle de album, ver artista de album, regresar
 * * [Video](https://youtu.be/82BJW3e5sho)
 
+* Login, ver listado de albumes, ver Coleccionista, agregar album, ver coleccionista
+* * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_paradac_uniandes_edu_co/Eb5Pd-SOl3lJmx5IOBCifSQBdOb9Ly0lmn-vHalL2_IjpA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Ag1j8q) 
+
