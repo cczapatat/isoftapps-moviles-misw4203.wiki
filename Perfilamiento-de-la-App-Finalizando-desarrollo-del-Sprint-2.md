@@ -17,51 +17,7 @@ De igual forma para analizar de una mejor manera el performance de la aplicació
 * Dispositivo Samsung S10 - Android 11
 ***
 ***
-## Ejecución del Perfilamiento en Dispositivo Xiaomi M2102J20SG - Xioami Poco X3 Pro. Android 12
-### HU-01
-Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
 
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
-### HU-02
-Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
-
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
-### HU-03
-Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
-
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-
-********(Adjuntar imagen)********
-
-### HU-04
-Durante la ejecución del análisis de perfilamiento para la HU-04 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
-
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
-### HU-07
-Durante la ejecución del análisis de perfilamiento para la HU-07 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
-
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
-
-***
 ## Ejecución del Perfilamiento en Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
 ### HU-01
 Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
