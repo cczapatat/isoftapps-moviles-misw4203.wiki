@@ -209,44 +209,58 @@ Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispo
 * **Memoria Máxima consumida:** 171MB
 * **Memoria Mínima consumida:** 95MB
 
-![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/084f9def-127a-470a-8cf8-927984cc4574)
-
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/6c9b5eee-e5ae-40ea-8a01-e014c6eb6621)
+
 ### HU-02
 Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 26%
+* **Memoria Máxima consumida:** 180MB 
+* **Memoria Mínima consumida:** 94.4MB
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/19a16f71-2f91-4c8b-832f-596157c448ff)
+
+
 ### HU-03
 Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 24%
+* **Memoria Máxima consumida:** 132MB
+* **Memoria Mínima consumida:** 91.2MB
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/becf7164-233e-4b55-8bbf-20cfada07639)
+
 
 
 ### HU-04
 Durante la ejecución del análisis de perfilamiento para la HU-04 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 33%
+* **Memoria Máxima consumida:** 150MB
+* **Memoria Mínima consumida:** 95.7%
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/3d222ff5-f1d1-4f3f-845c-b0ae13c29668)
+
+
+
 ### HU-07
 Durante la ejecución del análisis de perfilamiento para la HU-07 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 18&
+* **Memoria Máxima consumida:** 150.5MB
+* **Memoria Mínima consumida:** 90.6MB
+
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-********(Adjuntar imagen)********
+
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/c8544156-034d-43fb-9aae-170b2ca2928a)
+
+
+
 ***
 ***
 # Conclusiones
