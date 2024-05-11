@@ -1,10 +1,11 @@
 ## Inventario de Pruebas - Sprint 2
 
-Link
+[Link](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15283561/inventario-pruebas-exploratorias-s2.pdf)
+
 
 ## Pruebas con Expresso
 
-Estás pruebas se construyendo usando Expresso en Android para observar los archivos puede ir al siguiente enlace: [Link](https://github.com/cczapatat/isoftapps-moviles-misw4203/tree/develop/app/src/androidTest/java/miso4203/mobile/app/vinilos)
+Estás pruebas se construyendo usando Expresso en Android para observar los archivos puede ir al siguiente enlace: [Link](https://github.com/cczapatat/isoftapps-moviles-misw4203/tree/main/app/src/androidTest/java/miso4203/mobile/app/vinilos)
 
 ## Pruebas Manuales
 
