@@ -1,6 +1,7 @@
 # Micro-Optimizaciones Sprint 2
 ***
 
+
 ***
 
 ## Micro-Optimizaciones sugeridas por Android Lint
