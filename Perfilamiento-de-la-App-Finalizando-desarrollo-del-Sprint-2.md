@@ -78,9 +78,9 @@ Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 38%
 * **Memoria Máxima consumida:** 156mb
 * **Memoria Mínima consumida:** 85mb
-<br>
-Al realizar micro optimizaciones sobre esta Hu y adicionalmente al guardar datos en cache, se logra una reducción de uso de memoria considerable, pasando a un máximo de 156mb, es decir un 16%, asi mismo, el uso de memoria se ve mucho mas estable a lo largo del tiempo para la misma navegación sobre el detalle de albumes, logrando un consumo promedio de memporia de 130mb
-<br>
+
+* Al realizar micro optimizaciones sobre esta Hu y adicionalmente al guardar datos en cache, se logra una reducción de uso de memoria considerable, pasando a un máximo de 156mb, es decir un 16%, asi mismo, el uso de memoria se ve mucho mas estable a lo largo del tiempo para la misma navegación sobre el detalle de albumes, logrando un consumo promedio de memporia de 130mb
+
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/647971e7-27d2-449e-a0b6-5771805b24e3)
 ### HU-03
@@ -88,9 +88,9 @@ Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 17%
 * **Memoria Máxima consumida:** 110mb
 * **Memoria Mínima consumida:** 85mb
-<br>
-Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 115mb, presentando un pico máximo de 110mb. Esto indica que la presentación de la pantalla de navegación del listado de artistas se encuentra optimizada de manera adecuada para el dispositivo presentado.
-<br>
+
+* Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 115mb, presentando un pico máximo de 110mb. Esto indica que la presentación de la pantalla de navegación del listado de artistas se encuentra optimizada de manera adecuada para el dispositivo presentado.
+
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/4d790793-c655-4c94-93e7-39af588599aa)
@@ -100,10 +100,10 @@ Durante la ejecución del análisis de perfilamiento para la HU-04 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 26%
 * **Memoria Máxima consumida:** 120mb
 * **Memoria Mínima consumida:** 84mb
-<br>
-Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 110mb, presentando un pico máximo de 120mb.
+
+* Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 110mb, presentando un pico máximo de 120mb.
 Se evidencia un consumo optimo de recursos al momento de ver el detalle de los artistas.
-<br>
+
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/05d67438-b6a1-46a2-9ffc-ef97454ed119)
 
@@ -113,9 +113,9 @@ Durante la ejecución del análisis de perfilamiento para la HU-07 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 18%
 * **Memoria Máxima consumida:** 118mb
 * **Memoria Mínima consumida:** 50mb
-<br>
-Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 110mb, presentando un pico máximo de 118mb. Por lo cual la pantalla de creación de albumes se encuentra optimizada de forma satisfactorias.
-<br>
+
+* Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 110mb, presentando un pico máximo de 118mb. Por lo cual la pantalla de creación de albumes se encuentra optimizada de forma satisfactorias.
+
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/39dc70c1-cedc-4fad-a3e1-e5731ebbc07e)
 
