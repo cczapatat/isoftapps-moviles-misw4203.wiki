@@ -60,6 +60,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispo
 * **Memoria Máxima consumida:** 150MB
 * **Memoria Mínima consumida:** 56MB
 
+* En esta hu se selecciona el perfil de visitante y se navega atraves de la lista de albumes en la base de datos, adicionalmente se realiza la busqueda de videos y se muestra en la misma pantalla el resultado de la busqueda. Si se observa el uso de recursos, el impacto mas fuerte es en memoria donde el garbage collector actura el varias oportunidades limpiando la memoria desde los picos de 150MB, este es un dispositivo de bajos recursos, por lo cual se ven picos de uso de CPU de hasta 61%, ademas de varios picos de CPU cada vez que se filtra un album
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/3dde226c-a618-4d85-a4ca-6eeaf6dc2d96)
 
@@ -68,6 +69,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 77%
 * **Memoria Máxima consumida:** 100MB
 * **Memoria Mínima consumida:** 30MB
+* En esta hu se observa un incremento de memoria de hasta 150mb cuando se consulta el detalle de un album, ademas se observa como el garbage collector reclama recursos desde el máximo presentado, sin embargo, se ve un consumo de memoria estable de 120mb.Adicionalmente se observa un uso de CPU con varios picos cada vez que se ingresa al detalle de un album.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/49359fd5-f700-452e-bf89-a90c71c11f95)
