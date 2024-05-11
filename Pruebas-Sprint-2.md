@@ -14,8 +14,12 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/EbVvYRfbwdFErS5bwL1kyeEBfen_uZpcTNhC-Q1y4-z7Ww?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bKtbYA)
 
 * Login, ver listado de albumes, seleccionar primer album, ver detalle de album, ver artista de album, regresar
-* * [Video](<pre ccp_infra_version="3" ccp_infra_timestamp="1715400199322" ccp_infra_user_hash="3945091263" ccp_infra_copy_id="bf0c5cc5-3793-4c0b-ab6f-b7380d6489c1" data-ccp-timestamp="1715400199322" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
+* * <pre ccp_infra_version="3" ccp_infra_timestamp="1715400199322" ccp_infra_user_hash="3945091263" ccp_infra_copy_id="bf0c5cc5-3793-4c0b-ab6f-b7380d6489c1" data-ccp-timestamp="1715400199322" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
 https://youtu.be/82BJW3e5sho
+--
+
+
+</pre>
 --
 
 
