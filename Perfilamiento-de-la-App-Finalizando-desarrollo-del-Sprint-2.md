@@ -279,3 +279,8 @@ Al hacer un compartivo de la ejecución de este perfilamiento con el [ejecutado 
 
 * Para las historias **HU-01** y **HU-02** en general se puede observar una mejora significativa en cuanto al consumo de memoria que realiza la aplicacion durante su ejecucion tener un consumo de recursos estables y no tan oscilante. Consideramos que esto se debe prinipalmente a las micro optimizaciones realizadas para el manejo de caché de imagenes y evitar un consumo reiterativo del backend. 
 
+* Para las historias **HU-03** y **HU-04** que se desarrollaron y se implementaron con las micro optimizaciones, se observa que su comportamiento en cuanto a consumo de recursos como memoria es muy estable, asi mismo se observa bajos picos de CPU inclusive en dispositivos con bajos recursos. Por ejemplo en el dispositivo Samsung SM-A013M se observa un consumo bajo de recursos y un perfil de pocos picos en el uso de CPU, lo cual indica que estas optimizaciones ayudan a que dispositivos antiguos ejecuten la aplicación de manera correcta.
+
+
+* Para las historias **HU-07** que se desarrollo incluyendo las micro optimizaciones de forma directa, se evidencia un uso de cpu bajo y un consumo de memoria estable por ejemplo  para el dispositivo Samsung SM-A013M alrededor de 70mb , presentando un pico máximo de 74mb. La pantalla de agregar album se enfoca en unicamente recibir datos para almacenarlos como un nuevo album, sin embargo, la ejecución de la aplicación en esta pantalla es bastante estable y utiliza pocos recursos.
+
