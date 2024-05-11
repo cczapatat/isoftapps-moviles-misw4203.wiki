@@ -68,6 +68,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 36%
 * **Memoria Máxima consumida:** 155mb
 * **Memoria Mínima consumida:** 69mb
+<br>
 Despues de las micro optimizaciones en cuanto a refactorizacion de codigo, manejo de caches, entre otras, se observa que para la misma navegacion en los albumes se obtiene una reducción considerable del 26% en memoria maxima consumida, asi mismo, el uso de memoria se ve mucho mas estable a lo largo del tiempo para la misma navegación sobre el listado de albumes, logrando un consumo bajo de ram de 155mb
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/e4c0213f-506c-4721-a1d2-73f9da222d26)
@@ -76,6 +77,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 38%
 * **Memoria Máxima consumida:** 156mb
 * **Memoria Mínima consumida:** 85mb
+<br>
 Al realizar micro optimizaciones sobre esta Hu y adicionalmente al guardar datos en cache, se logra una reducción de uso de memoria considerable, pasando a un máximo de 156mb, es decir un 16%, asi mismo, el uso de memoria se ve mucho mas estable a lo largo del tiempo para la misma navegación sobre el detalle de albumes, logrando un consumo promedio de memporia de 130mb
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/647971e7-27d2-449e-a0b6-5771805b24e3)
@@ -84,6 +86,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 17%
 * **Memoria Máxima consumida:** 110mb
 * **Memoria Mínima consumida:** 85mb
+<br>
 Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 115mb, presentando un pico máximo de 110mb. Esto indica que la presentación de la pantalla de navegación del listado de artistas se encuentra optimizada de manera adecuada para el dispositivo presentado.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
@@ -95,6 +98,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-04 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 26%
 * **Memoria Máxima consumida:** 120mb
 * **Memoria Mínima consumida:** 84mb
+<br>
 Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 110mb, presentando un pico máximo de 120mb.
 Se evidencia un consumo optimo de recursos al momento de ver el detalle de los artistas.
 
@@ -107,6 +111,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-07 en este dispo
 * **Porcentaje CPU Máximo alcanzado:** 18%
 * **Memoria Máxima consumida:** 118mb
 * **Memoria Mínima consumida:** 50mb
+<br>
 Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 110mb, presentando un pico máximo de 118mb. Por lo cual la pantalla de creación de albumes se encuentra optimizada de forma satisfactorias.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
