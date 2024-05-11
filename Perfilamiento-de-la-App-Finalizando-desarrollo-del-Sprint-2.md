@@ -205,9 +205,11 @@ A continuación se adjunta una imagen de la ejecución del análisis de perfilam
 ## Ejecución del Perfilamiento en Dispositivo Samsung S10 - Android 11
 ### HU-01
 Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** XXX
-* **Memoria Máxima consumida:** XXX
-* **Memoria Mínima consumida:** XXX
+* **Porcentaje CPU Máximo alcanzado:** 21%
+* **Memoria Máxima consumida:** 171MB
+* **Memoria Mínima consumida:** 95MB
+
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/084f9def-127a-470a-8cf8-927984cc4574)
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
 ********(Adjuntar imagen)********
