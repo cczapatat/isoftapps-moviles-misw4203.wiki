@@ -13,46 +13,6 @@ De igual forma para analizar de una mejor manera el performance de la aplicació
 * Dispositivo Samsung S10 - Android 11
 ***
 ***
-## Ejecución del Perfilamiento en Dispositivo Xiaomi M2102J20SG - Xioami Poco X3 Pro. Android 12
-### HU-01
-Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 26%
-* **Memoria Máxima consumida:** 173MB
-* **Memoria Mínima consumida:** 78MB
-
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/928b6342-561f-49d1-9f75-ecd04de07472)
-### HU-02
-Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 21%
-* **Memoria Máxima consumida:** 193B
-* **Memoria Mínima consumida:** 93MB
-
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/3149e171-6b70-412a-8fce-c7e08e2c7b0b)
-***
-## Ejecución del Perfilamiento en Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
-### HU-01
-Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 30%
-* **Memoria Máxima consumida:** 208MB
-* **Memoria Mínima consumida:** 125MB
-
-* En esta hu se selecciona el perfil de visitante y se navega atraves de la lista de albumes en la base de datos, adicionalmente se realiza la busqueda de videos y se muestra en la misma pantalla el resultado de la busqueda. Si se observa el uso de recursos, el impacto mas fuerte es en memoria donde el garbage collector actura el varias oportunidades limpiando la memoria desde los picos de 208MB
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/485b1c1d-7573-41a4-858c-ad5e65d53cda)
-
-### HU-02
-Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 16%
-* **Memoria Máxima consumida:** 184MB
-* **Memoria Mínima consumida:** 120MB
-
-* En esta hu se observa un incremento de memoria de hasta 184mb cuando se consulta el detalle de un album, ademas se observa como el garbage collector reclama recursos desde el máximo presentado, sin embargo, se ve un consumo de memoria estable de 177mb.
-
-A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/7ecdd1ae-dcb9-4475-b786-2a9ad705532e)
-***
 ## Ejecución del Perfilamiento en Dispositivo Samsung SM-A013M - Android 10
 ### HU-01
 Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
