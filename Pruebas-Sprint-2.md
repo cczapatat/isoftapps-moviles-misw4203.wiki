@@ -16,14 +16,3 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * Login, ver listado de albumes, seleccionar primer album, ver detalle de album, ver artista de album, regresar
 * [Video](https://youtu.be/82BJW3e5sho)
 
-
-
-</pre>
---
-
-
-</pre>
---
-
-
-</pre>)
