@@ -14,7 +14,7 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/EbVvYRfbwdFErS5bwL1kyeEBfen_uZpcTNhC-Q1y4-z7Ww?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bKtbYA)
 
 * Login, ver listado de albumes, seleccionar primer album, ver detalle de album, ver artista de album, regresar
-* [Prueba MAN- 004](https://youtu.be/82BJW3e5sho)
+* [Video](https://youtu.be/82BJW3e5sho)
 --
 
 
