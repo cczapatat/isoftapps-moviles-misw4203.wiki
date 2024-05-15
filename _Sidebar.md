@@ -28,7 +28,7 @@
    #### 
 ----------
    ### Sprint 3
- * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+   * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
    * [Velocidad Sprint 2](Velocidad-Sprint-2)
    * [Sprint 3 Planeacion](Sprint-3-Planeación)
    * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-3)
