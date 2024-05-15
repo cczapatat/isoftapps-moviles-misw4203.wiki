@@ -17,7 +17,9 @@ La siguiente imagen muestra las recomendaciones y mejoras que surgieron en cuant
 ### Advertencias y Mejoras relacionadas a la ausencia de etiquetas de contenido para algunos elementos
 La siguiente imagen muestra la identificación de algunos elementos que actualmente no cuentan con etiquetas de contenido que puedan ser leidas por un lector de pantalla: <br>
 <img width="1228" alt="Screenshot 2024-05-15 at 03 12 50" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/9ffb8fac-c86a-428c-942b-27909d85a6d8">
-
+<br>
+<br>
+***
 
 ## Análisis de Accesibilidad a Partir de la ejecución de pruebas exploratorias con Aplicacion Test De Accesibilidad
 ### Resultados obtenidos antes de la ejecución del sprint en Celular Huawei P30 Pro - Android 11
@@ -41,9 +43,10 @@ Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cua
 <img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/a8f870f9-4fc8-40e5-908a-9c33d08bb26c">
 <img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/28c08251-3fb8-46ee-ac8d-870c722c14de">
 <img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/31004ce7-b615-4718-b398-8579b9e87186">
+<br>
+<br>
 
-
-
+***
 ## Análisis de Accesibilidad a Partir de la ejecución de pruebas exploratorias con Analizador estatico de Codigo Lint
 ### Resultados obtenidos antes de la ejecución del sprint en Celular Huawei P30 Pro - Android 11
 Las siguiente imagen muestra las recomendaciones y mejoras que surgieron una vez se hizo la inspeccion del codigo utilizando el analizador estatico lint en android studio: <br>
