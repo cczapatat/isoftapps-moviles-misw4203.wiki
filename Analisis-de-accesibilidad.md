@@ -31,16 +31,16 @@ Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cua
 
 ### Advertencias y Mejoras relacionadas al contraste de colores
 Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cuanto al contraste de colores que tienen algunos objetos para cumplir con los estándares de accesibilidad: <br>
-<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/82656e12-f903-4d1f-bf9f-3bfd96de8910">
-<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/44b13fa0-6857-4e06-bdeb-09cee1465062">
-<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/a8a97a6b-3967-48b5-8622-f25c92ce8765">
-<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/d0990502-9223-48eb-b628-08cd2a8203fd">
+<img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/82656e12-f903-4d1f-bf9f-3bfd96de8910">
+<img width="200" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/44b13fa0-6857-4e06-bdeb-09cee1465062">
+<img width="200" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/a8a97a6b-3967-48b5-8622-f25c92ce8765">
+<img width="200" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/d0990502-9223-48eb-b628-08cd2a8203fd">
 
 ### Advertencias y Mejoras relacionadas al etiquetado y descripción de los componentes
 Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cuanto al etiquetado y descripción de algunos elementos para que puedan ser leídos por un lector de pantalla: <br>
-<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/a8f870f9-4fc8-40e5-908a-9c33d08bb26c">
-<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/28c08251-3fb8-46ee-ac8d-870c722c14de">
-<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/31004ce7-b615-4718-b398-8579b9e87186">
+<img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/a8f870f9-4fc8-40e5-908a-9c33d08bb26c">
+<img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/28c08251-3fb8-46ee-ac8d-870c722c14de">
+<img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/31004ce7-b615-4718-b398-8579b9e87186">
 
 
 
