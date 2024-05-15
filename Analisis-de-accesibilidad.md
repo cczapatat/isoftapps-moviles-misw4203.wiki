@@ -22,9 +22,33 @@ La siguiente imagen muestra la identificación de algunos elementos que actualme
 ## Análisis de Accesibilidad a Partir de la ejecución de pruebas exploratorias con Aplicacion Test De Accesibilidad
 ### Resultados obtenidos antes de la ejecución del sprint en Celular Huawei P30 Pro - Android 11
 
+### Advertencias y Mejoras relacionadas al tamaño de los objetos táctiles
+Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cuanto al tamaño de algunos objetos para cumplir con los estándares de accesibilidad: 
+<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/20f01d3f-9eab-4472-b6ea-a12c99836fe8">
+<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/ff39d331-46ee-45ac-a5f7-86a153ee63e2">
+<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/96013a93-0325-40f3-b9cb-43d5796d43ab">
+<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/05da8ac8-80ea-4cb1-98b7-777136f763b4">
+
+### Advertencias y Mejoras relacionadas al contraste de colores
+Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cuanto al contraste de colores que tienen algunos objetos para cumplir con los estándares de accesibilidad: <br>
+<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/82656e12-f903-4d1f-bf9f-3bfd96de8910">
+<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/44b13fa0-6857-4e06-bdeb-09cee1465062">
+<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/a8a97a6b-3967-48b5-8622-f25c92ce8765">
+<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/d0990502-9223-48eb-b628-08cd2a8203fd">
+
+### Advertencias y Mejoras relacionadas al etiquetado y descripción de los componentes
+Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cuanto al etiquetado y descripción de algunos elementos para que puedan ser leídos por un lector de pantalla: <br>
+<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/a8f870f9-4fc8-40e5-908a-9c33d08bb26c">
+<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/28c08251-3fb8-46ee-ac8d-870c722c14de">
+<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/31004ce7-b615-4718-b398-8579b9e87186">
+
+
+
 ## Análisis de Accesibilidad a Partir de la ejecución de pruebas exploratorias con Analizador estatico de Codigo Lint
 ### Resultados obtenidos antes de la ejecución del sprint en Celular Huawei P30 Pro - Android 11
+Las siguiente imagen muestra las recomendaciones y mejoras que surgieron una vez se hizo la inspeccion del codigo utilizando el analizador estatico lint en android studio: <br>
 
+![Screenshot 2024-05-15 at 04 51 16](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/3957d263-e9c4-4edb-a06c-5ceb281bd835)
 
 
  
