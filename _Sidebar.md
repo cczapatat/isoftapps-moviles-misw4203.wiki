@@ -28,6 +28,15 @@
    #### 
 ----------
    ### Sprint 3
+ * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+   * [Velocidad Sprint 2](Velocidad-Sprint-2)
+   * [Sprint 3 Planeacion](Sprint-3-Planeación)
+   * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-3)
+   * [Estrategia de Pruebas Sprint 3]()
+   * [Pruebas Sprint 3](Pruebas-Sprint-3)
+   * [APK Sprint 3]()
+   * [Micro-Optimizaciones](Micro‐Optimizaciones-Sprint-3)
+   * [Perfilamiento de la APP Sprint 3](Perfilamiento-de-la-App-Finalizando-desarrollo-del-Sprint-3)
    #### 
 ----------
    ### Releases
