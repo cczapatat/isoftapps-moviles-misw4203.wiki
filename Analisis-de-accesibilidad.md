@@ -24,10 +24,10 @@ La siguiente imagen muestra la identificación de algunos elementos que actualme
 
 ### Advertencias y Mejoras relacionadas al tamaño de los objetos táctiles
 Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cuanto al tamaño de algunos objetos para cumplir con los estándares de accesibilidad: 
-<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/20f01d3f-9eab-4472-b6ea-a12c99836fe8">
-<img width="300" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/ff39d331-46ee-45ac-a5f7-86a153ee63e2">
-<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/96013a93-0325-40f3-b9cb-43d5796d43ab">
-<img width="300" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/05da8ac8-80ea-4cb1-98b7-777136f763b4">
+<img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/20f01d3f-9eab-4472-b6ea-a12c99836fe8">
+<img width="200" alt="Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/ff39d331-46ee-45ac-a5f7-86a153ee63e2">
+<img width="200" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/96013a93-0325-40f3-b9cb-43d5796d43ab">
+<img width="200" alt="[Screenshot 2024-05-15 at 03 11 29" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/05da8ac8-80ea-4cb1-98b7-777136f763b4">
 
 ### Advertencias y Mejoras relacionadas al contraste de colores
 Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cuanto al contraste de colores que tienen algunos objetos para cumplir con los estándares de accesibilidad: <br>
