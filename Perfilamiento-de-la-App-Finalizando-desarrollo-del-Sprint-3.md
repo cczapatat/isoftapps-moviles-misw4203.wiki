@@ -60,29 +60,38 @@ A continuación se adjunta una imagen de la ejecución del análisis de perfilam
 ## Ejecución del Perfilamiento en Dispositivo Samsung SM-A013M - Android 10
 ### HU-05
 Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** %
-* **Memoria Máxima consumida:** mb
-* **Memoria Mínima consumida:** mb
+* **Porcentaje CPU Máximo alcanzado:** 69%
+* **Memoria Máxima consumida:** 127mb
+* **Memoria Mínima consumida:** 57mb
+
+* Esta HU se prueba en un dispositivo de bajos recursos, y se observa la ejecución de Garbage collector una vez se sale de la pantalla de login, una vez se entra en el listado de coleccionistas, se observa bajo uso de cpu y el consumo de memoria de forma estable.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/23072881-28c4-4a56-9f9b-d7b99037420a)
 
 
 ### HU-06
 Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** %
-* **Memoria Máxima consumida:** mb
-* **Memoria Mínima consumida:** mb
+* **Porcentaje CPU Máximo alcanzado:** 53%
+* **Memoria Máxima consumida:** 102mb
+* **Memoria Mínima consumida:** 56mb
+
+* Esta HU se prueba en el dispositivo de bajos recursos y una vez la pantalla se encuentra en el detalle de coleccionistas, el consumo de memoria se estabiliza alrededor de 100mb y el uso de cpu disminuye.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/fd85dce8-bcf2-496b-a813-9e6ad2d7dd6e)
 
 
 ### HU-08
 Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** %
-* **Memoria Máxima consumida:** mb
-* **Memoria Mínima consumida:** mb
+* **Porcentaje CPU Máximo alcanzado:** 51%
+* **Memoria Máxima consumida:** 105mb
+* **Memoria Mínima consumida:** 57mb
+
+* Esta HU se monitorea en un dispositivo de bajos recursos y se evidencia un consumo de memoria estable alrededor de 100mb, asi mismo unos picos bajos de uso de cpu cada vez que se añade un nuevo track al album.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/26084e99-305d-402c-b2c9-4c108ff09d85)
 
 
 ***
@@ -155,7 +164,7 @@ Al realizar el perfilamiento con las 3 historias de usuario del sprint 3 podemos
 * Para las historias **HU-05** y **HU-06** que se desarrollaron y se implementaron con las micro optimizaciones, se observa que su comportamiento en cuanto a consumo de recursos como memoria es muy estable, asi mismo se observa bajos picos de CPU inclusive en dispositivos con bajos recursos. Por ejemplo en el dispositivo Samsung SM-A013M se observa un consumo bajo de recursos y un perfil de pocos picos en el uso de CPU, lo cual indica que estas optimizaciones ayudan a que dispositivos antiguos ejecuten la aplicación de manera correcta.
 
 
-* Para las historias **HU-08** que se desarrollo incluyendo las micro optimizaciones de forma directa, se evidencia un uso de cpu bajo y un consumo de memoria estable por ejemplo  para el dispositivo Samsung SM-A013M alrededor de 70mb , presentando un pico máximo de 74mb. La pantalla de agregar album se enfoca en unicamente recibir datos para almacenarlos como un nuevo album, sin embargo, la ejecución de la aplicación en esta pantalla es bastante estable y utiliza pocos recursos.
+* Para las historias **HU-08** que se desarrollo incluyendo las micro optimizaciones de forma directa, se evidencia un uso de cpu bajo y un consumo de memoria estable por ejemplo  para el dispositivo Samsung SM-A013M alrededor de 100mb , presentando un pico máximo de 102mb. La pantalla de agregar track al album se enfoca en unicamente recibir datos para asociar a un nuevo album, sin embargo, la ejecución de la aplicación en esta pantalla es bastante estable y utiliza pocos recursos.
 
 * Para todas las Hus del release 3, no se observa que la aplicación falle por errores de falta de memoria o se quede esperando por peticiones de red.
 
