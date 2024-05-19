@@ -21,35 +21,38 @@ De igual forma para analizar de una mejor manera el performance de la aplicació
 ## Ejecución del Perfilamiento en Dispositivo Xiaomi M2101K7BL - Xioami Redmi Note 11. Android 13
 ### HU-05
 Durante la ejecución del análisis de perfilamiento para la HU-05 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** %
-* **Memoria Máxima consumida:** mb
-* **Memoria Mínima consumida:** mb
+* **Porcentaje CPU Máximo alcanzado:** 37%
+* **Memoria Máxima consumida:** 140mb
+* **Memoria Mínima consumida:** 70mb
 <br>
-Despues de las micro optimizaciones en cuanto a refactorizacion de codigo, manejo de caches, entre otras, se observa que para la misma navegacion en los albumes se obtiene una reducción considerable del 26% en memoria maxima consumida, asi mismo, el uso de memoria se ve mucho mas estable a lo largo del tiempo para la misma navegación sobre el listado de albumes, logrando un consumo bajo de ram de 155mb
+Despues de las micro optimizaciones en cuanto a refactorizacion de codigo, manejo de caches, entre otras, se observa que para la misma navegacion en los coleccionistas se obtiene un bajo consumo de meoria, asi mismo, su perfil se estable a lo largo del tiempo para la misma navegación sobre el listado de coleccionistas alrededor de 130mb, logrando un consumo bajo de ram. Asi mismo no se observan picos de uso de cpu aun cuando se buscan coleccionistas
 <br>
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/e49654c2-f7bf-4cbe-bfaf-08388a16afbc)
 
 
 ### HU-06
 Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 38%
-* **Memoria Máxima consumida:** 156mb
+* **Porcentaje CPU Máximo alcanzado:** 32%
+* **Memoria Máxima consumida:** 140mb
 * **Memoria Mínima consumida:** 85mb
 
-* Al realizar micro optimizaciones sobre esta Hu y adicionalmente al guardar datos en cache, se logra una reducción de uso de memoria considerable, pasando a un máximo de 156mb, es decir un 16%, asi mismo, el uso de memoria se ve mucho mas estable a lo largo del tiempo para la misma navegación sobre el detalle de albumes, logrando un consumo promedio de memporia de 130mb
+* Al realizar micro optimizaciones sobre esta Hu y adicionalmente al guardar datos en cache, se logra una reducción de uso de memoria considerable, pasando a un máximo de 140mb, asi mismo, el uso de memoria se ve mucho mas estable a lo largo del tiempo para la misma navegación sobre el detalle de coleccionistas. Se observan bajos picos de cpu cada vez que se ingresa al detalle.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/1d3fba44-c58b-405d-82d5-5e9714ffce3e)
 
 
 ### HU-08
 Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 17%
-* **Memoria Máxima consumida:** 110mb
+* **Porcentaje CPU Máximo alcanzado:** 36%
+* **Memoria Máxima consumida:** 136mb
 * **Memoria Mínima consumida:** 85mb
 
-* Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 115mb, presentando un pico máximo de 110mb. Esto indica que la presentación de la pantalla de navegación del listado de artistas se encuentra optimizada de manera adecuada para el dispositivo presentado.
+* Esta hu se implementa y se agregan de forma inmediata las micro optimizaciones, se observa un uso de cpu bajo y un consumo de memoria estable alrededor de 130mb, presentando un pico máximo de 136mb. Esto indica que la presentación de la pantalla de navegación de asociar tracks a un album se encuentra optimizada de manera adecuada para el dispositivo presentado.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/a0654a41-8a83-45d6-8e80-d74ec2dc623b)
 
 
 ***
