@@ -28,6 +28,7 @@ Durante la ejecución del análisis de perfilamiento para la HU-05 en este dispo
 Despues de las micro optimizaciones en cuanto a refactorizacion de codigo, manejo de caches, entre otras, se observa que para la misma navegacion en los coleccionistas se obtiene un bajo consumo de meoria, asi mismo, su perfil se estable a lo largo del tiempo para la misma navegación sobre el listado de coleccionistas alrededor de 130mb, logrando un consumo bajo de ram. Asi mismo no se observan picos de uso de cpu aun cuando se buscan coleccionistas
 <br>
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+
 ![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142317192/e49654c2-f7bf-4cbe-bfaf-08388a16afbc)
 
 
