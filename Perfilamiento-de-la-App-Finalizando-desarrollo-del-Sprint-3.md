@@ -136,35 +136,41 @@ A continuación se adjunta una imagen de la ejecución del análisis de perfilam
 
 
 ***
-## Ejecución del Perfilamiento en Dispositivo Samsung S10 - Android 11
+## Ejecución del Perfilamiento en Dispositivo Xiaomi Pocox3 Pro - Android 12
 ### HU-05
-Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 
-* **Memoria Máxima consumida:** 
-* **Memoria Mínima consumida:** 
+Durante la ejecución del análisis de perfilamiento para la HU-05 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado: 42%
+* **Memoria Máxima consumida: 189 MB
+* **Memoria Mínima consumida: 95.7 MB
+
+Al iniciar la aplicación se observa picos de CPU los cuales se normalizan a medidad que se usa la aplicación, al igual que el consumo de memoria tomando como referencia el uso de las técnicas de uso de cache y pintado ajustado a las necesidades. 
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-
+<img width="1776" alt="image" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/391d86d6-6d78-4a97-a2bf-c0765fe1892d">
 
 
 ### HU-06
-Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 
-* **Memoria Máxima consumida:** 
-* **Memoria Mínima consumida:** 
+Durante la ejecución del análisis de perfilamiento para la HU-06 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado: 35%
+* **Memoria Máxima consumida:  141 MB
+* **Memoria Mínima consumida:  133 MB
+
+Durante el uso de la aplicación se observa un consumo lineal de recursos, sin picos o anomalias, teniendo como base el uso de las estrategias de cache.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-
+<img width="1761" alt="image" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/21def714-0094-4343-9722-fbfc0a491fc7">
 
 
 ### HU-08
-Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 
-* **Memoria Máxima consumida:** 
-* **Memoria Mínima consumida:** 
+Durante la ejecución del análisis de perfilamiento para la HU-08 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:  35%
+* **Memoria Máxima consumida: 172 MB
+* **Memoria Mínima consumida: 136 MB
+
+Se observa un consumo lineal estable solo, se observa pequeños picos cuando se generan los mensajes de advertencia de los formularios al momento de validar el añadir un nuevo track.
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
-
+<img width="1766" alt="image" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/0e21ad62-e0c3-4b94-be55-23c221b0ed9d">
 
 
 
