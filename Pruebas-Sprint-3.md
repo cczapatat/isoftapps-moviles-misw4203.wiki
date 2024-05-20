@@ -44,8 +44,8 @@ Respecto al consumo de memoria, esta no fue mas de 225KiB la cual se obtuvo al c
 
 Como evidencias de las pruebas manuales se comparten los siguientes enlaces a videos.
 
-* XXX
-* * Video
+* Asociar tracks con un album
+* * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/ETIfqZNOtYhCgQWFd7IuZKMBjdS8N3eiOkEDsUDCH9TUxQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ldzJPI)
 
 * YYY
 * * Video
