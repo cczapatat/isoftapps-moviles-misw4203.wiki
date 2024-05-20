@@ -4,6 +4,7 @@
 ![Diagrama de Componentes drawio (1)](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142464807/86fa9c3f-c0fc-4bb4-a820-6bed56233431)
 
 
+
 # Diagrama de Paquetes
 ----------
 
