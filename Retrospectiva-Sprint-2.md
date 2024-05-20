@@ -8,6 +8,6 @@ Para este Sprint 3, esperamos poder avanzar sin mayor contratiempo en la ejecuci
 
 # Miro - Tablero
 ----------
-Tablero con apuntes, observaciones y conclusiones de la actividad de restrospectiva del sprint 2, por favor dirigirse al siguiente [enlace]() 
+Tablero con apuntes, observaciones y conclusiones de la actividad de restrospectiva del sprint 2, por favor dirigirse al siguiente [enlace](https://miro.com/app/board/uXjVKH3lykw=/?share_link_id=393642735578) 
 
-![image]()
+![Screenshot 2024-05-19 at 19 06 08](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/e13ffe2c-3090-4fd3-bb30-e1d40faea249)
