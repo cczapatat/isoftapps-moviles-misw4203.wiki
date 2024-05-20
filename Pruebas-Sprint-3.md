@@ -44,7 +44,7 @@ Respecto al consumo de memoria, esta no fue mas de 225KiB la cual se obtuvo al c
 
 Como evidencias de las pruebas manuales se comparten los siguientes enlaces a videos.
 
-* Asociar tracks con un album
+* Asociar tracks con un album, Asociar tracks con un album, Ingresar a la aplicación como invitado, no se observa la forma de asociar un track, hacer logout, ingresar como coleccionista y asociar un track
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/ETIfqZNOtYhCgQWFd7IuZKMBjdS8N3eiOkEDsUDCH9TUxQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ldzJPI)
 
 * YYY
