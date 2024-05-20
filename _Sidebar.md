@@ -32,7 +32,7 @@
    * [Velocidad Sprint 2](Velocidad-Sprint-2)
    * [Sprint 3 Planeacion](Sprint-3-Planeación)
    * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-3)
-   * [Estrategia de Pruebas Sprint 3]()
+   * [Estrategia de Pruebas Sprint 3](https://github.com/cczapatat/isoftapps-moviles-misw4203/blob/main/apks/milestones/iteracion3/app-vinilos-pre-entrega-sprint-3.apk)
    * [Pruebas Sprint 3](Pruebas-Sprint-3)
    * [APK Sprint 3]()
    * [Micro-Optimizaciones](Micro‐Optimizaciones-Sprint-3)
