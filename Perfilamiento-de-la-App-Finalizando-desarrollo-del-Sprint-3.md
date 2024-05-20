@@ -97,30 +97,42 @@ A continuación se adjunta una imagen de la ejecución del análisis de perfilam
 ***
 ## Ejecución del Perfilamiento en Dispositivo Huawei P30 Pro - Android 10.0
 ### HU-05
-Durante la ejecución del análisis de perfilamiento para la HU-01 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 
-* **Memoria Máxima consumida:** 
-* **Memoria Mínima consumida:** 
+Durante la ejecución del análisis de perfilamiento para la HU-05 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 31%
+* **Memoria Máxima consumida:** 140MB
+* **Memoria Mínima consumida:** 61,4MB
+
+<br>
+Despues de las micro optimizaciones en cuanto a refactorizacion de codigo, manejo de caches, entre otras, se observa que para la misma navegacion en los coleccionistas se obtiene un bajo consumo de memoria, asi mismo, su perfil se estable a lo largo del tiempo para la misma navegación sobre el listado de coleccionistas alrededor de 140mb, logrando un consumo bajo de ram. Asimismo no se observan picos anomalos de uso de cpu aun cuando se buscan coleccionistas logrando como maximo valor un 31% de consumo. 
+<br>
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![image](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/877911a5-eccd-4cbc-91b8-7647d1af5f2a)
+
 
 
 ### HU-06
-Durante la ejecución del análisis de perfilamiento para la HU-02 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 
-* **Memoria Máxima consumida:** 
-* **Memoria Mínima consumida:** 
+Durante la ejecución del análisis de perfilamiento para la HU-06 en este dispostivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 34%
+* **Memoria Máxima consumida:** 137,2MB
+* **Memoria Mínima consumida:** 56,8MB
+
+* Para esta HU se logra observar que el haber implementado micro optimizaciones como el uso del cache manager para el almacenamiento en memoria de los detalles de los colleccionistas haciendo que el consumo de cpu sea mínimo y sea menor a 15%. Cuando se carga la primera activity de la aplicación es donde se logra el mayor consumo en CPU de la app logrando un pico de 34%
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![Screenshot 2024-05-19 at 21 25 24](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/486e7b80-79c8-4403-8bf3-1007bbafadff)
 
 
 ### HU-08
-Durante la ejecución del análisis de perfilamiento para la HU-03 en este dispostivo se logró evidenciar lo siguiente:  
-* **Porcentaje CPU Máximo alcanzado:** 
-* **Memoria Máxima consumida:** 
-* **Memoria Mínima consumida:** 
+Durante la ejecución del análisis de perfilamiento para la HU-08 en este dispositivo se logró evidenciar lo siguiente:  
+* **Porcentaje CPU Máximo alcanzado:** 34%
+* **Memoria Máxima consumida:** 113,4MB
+* **Memoria Mínima consumida:** 60,8MB
+
+Para esta HU el análisis de perfilamiento realizado en este dispositivo denota un mínimo consumo de memoria y cpu. Consideramos que el hacer uso de una pantalla en la que no se tiene mayor contenido ayudan a dicho consumo mínimo. De igual forma se observa que el consumo de cpu y energía es estable durante la ejecución. 
 
 A continuación se adjunta una imagen de la ejecución del análisis de perfilamiento para esta historia de usuario:
+![Screenshot 2024-05-19 at 21 26 43](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/b422fe3e-7e03-42bb-a4ac-d75a07cc17d1)
 
 
 ***
