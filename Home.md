@@ -21,6 +21,7 @@ Vinilos
 ***
 
 # Estrategia de Pruebas
-[Estrategia pruebas Sprint 3.pdf](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15370767/estrategia.pruebas.sprint.3.pdf)
+[strategia pruebas Sprint 3.pdf](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15382899/estrategia.pruebas.sprint.3.pdf)
+
 
 
