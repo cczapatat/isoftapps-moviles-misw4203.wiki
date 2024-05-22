@@ -35,9 +35,42 @@ Por otro lado en cuanto al rendimiento de la aplicacion en terminos de consumo d
 Respecto al consumo de memoria, esta no fue mas de 225KiB la cual se obtuvo al comienzo de las pruebas, lo cual es normal dado que para esta etapa de la ejecución se están creando varios objetos en la memoria. Una vez sucede esto, se puede observar que el consumo de memoria a lo largo de la ejecución de las pruebas está por debajo de los 200KiB:
 <img width="1213" alt="Screenshot 2024-05-15 at 02 54 21" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/de415930-23f5-4341-984f-db7e7eff2ec8">
 
+------
+
+### Pruebas Finales incluyendo el desarrollo de la Iteracion 3 
+Estás pruebas se construyeron usando Firebase Testlab.
+
+#### Mapa de Navegacion
+Para Observar el mapa de navegación : [Link](https://ff1ce6be540230885b9d914a46feca8634bbb82d7556d0064dc90c7-apidata.googleusercontent.com/download/storage/v1/b/test-lab-bw6dn9jmpy0w8-ya3wpf1zxc79u/o/web-build_20240522_lnpf%2Fredfin-30-en_US-portrait%2Fartifacts%2Foutput%2Fsitemap.png?jk=ASOpP9ghjikAoAAkT-6Naabfc1AlWyp3mfzma0BYnV2TiAoNuKzHoJnPMB7aSroixqPlRT1Wac-yVHYJHBgsieVYlXuLN37AEWFOuqt-GDzo5oJgeoxysCmgxOXHDJfwyCCuNRURuJk81qv3g4QshKkK4EPoG_YE1-gnej8L6vJic-E-ZHZ45j3fnr3twlUS4bfNqkcz7iE7cqs3OMiR3v-e0NXGR247961J_AIZxNuONTqY7ecHdT-d3Bm1lffKWJ1D8AoAJ63rMNFJBaIUnmPAkjkLetGZ7fan91D1pCiznkfOrz6EG_A0ZwoHS1bdA9jL7jOCd7jtrddWs53WNAL_SDXEbQoMKZ4gN1IyETz7zGaVSRQawJtQnopQDq4g6ZpDJ0eGCQCZNnXc4u96ZN1byyyAUDRGlay1bBMkpDgOXDXmXeMptpMaP_ik-dLOKc_UN5SzrSdxs9243K-A1DhSJEDrOrbI9CKlFr5ii85IpRLm1F2AkM0HxaoTRMlq2Li7D7vYjzsoVF9M4EL5ziFdseU11hJPJTF-g3_YXcwo5ICfkt-StgwDFJeZ74onoZlJgMunpARD4m3k4eJCGxF9T6GcYMO1woIuReu5QAWnQATMFTcHPr4K1js1O1d3twUAxgRkW5Ph-_p1O-2G0rUC2cV5Dg6SkvYThajc0XtaVGYEedvSzUmiM2cveuF3ChetwQ1SFlUQg9uN2-Iwt5Z2mwUTOgvG48Xc4JYD9p_-2-Yc4nBmhpz5qPhNtfXeWatnbWqE_1L8i9AVgL_LOop336Gp2QII7dKrYsFRRfvlIXIM-yIllW2Nsmygi0iZWdt8h_Wxc5zjbyDzsyHjanVptwGHDBqCfKZ-97u1dMa2NX41tYgPraz9wGoyNTejv2EKm0zD5ykgj4Zuc3RKdhd5vWNOrPcXDHbv6kIblNFaHkf6KM_EA-PpmOVvWBrY9Uygerd0xzS4jm-ruHrBRhzNwS6k27CdP3u1UM2Q_R-GEHTBHUCLeHdIoZTP_44FzAFKUW5hgtzrphE6VeHwrBF51m-nFk1O7THqAdk2fMOFl1aItH_7O98RqHC5c4EDjd91QvMhB-UZMCTJXNSP4KXWcPWHxErkOjdcsAGLQGwXQFk2gNM9yKCbCqrhK7vPdQgNKzuN9c0h9UW8FvWBzUoeHBz8497xk1PZl0M_8Es_AHqWMN_vRtjzHa2QS8TlQjD_FTo-nay2AygxqmXxyKhVBFpgSsO4hXyj080BYEuDJC5c5j8&isca=1)
+<img width="1508" alt="Screenshot 2024-05-22 at 17 28 44" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/d7af0874-2be5-47a0-8ba2-5895c876e596">
+
+
+#### Video
+Para observar el video de la ejecucion de las pruebas de reconocimiento realizadas por el robot de Firebase Testlab puede dirigirse al siguiente [enlace](https://storage.cloud.google.com/test-lab-bw6dn9jmpy0w8-ya3wpf1zxc79u/web-build_20240522_lnpf/redfin-30-en_US-portrait/video.mp4?authuser=0)
+
+#### Analisis de la Ejecucion de las Pruebas
+
+De la anterior imagen podemos observar que durante la ejecución de las pruebas de reconocimiento el robot de firebase testlab recorrió 22 pantallas durante 5 minutos e identificó 97 acciones 
+
+Como Se observa en la siguiente imagen la ejecución de las pruebas de reconocimiento en Firebase Testlab fue exitoso: 
+<img width="1364" alt="Screenshot 2024-05-22 at 17 32 43" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/6615c4dd-f283-49e3-924e-f63e6592765d">
+
+
+En la siguiente imagen se pueden observar algunos de los screenshoots que fueron tomados por el robot durante la ejecución de las pruebas de reconocimiento: 
+<img width="1184" alt="Screenshot 2024-05-22 at 17 33 46" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/4ca0aa2f-016c-49e9-8c6c-de739f29a8ee">
+
+
+Por otro lado en cuanto al rendimiento de la aplicacion en terminos de consumo de CPU, el maximo porcentaje de consumo fue *15%*. Esto se originó cuando el robot estaba realizando la exploracion en la pantalla artistas, tal y como se observa en la siguiente imagen: 
+<img width="1293" alt="Screenshot 2024-05-22 at 17 36 13" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/06c8eee8-76dd-455d-9d2e-56936fc9ce1e">
+
+
+Respecto al consumo de memoria, esta no fue mas de 223KiB la cual se obtuvo en el mismo segmento de la prueba, lo cual es normal dado que para esta etapa de la ejecución se están creando varios objetos en la memoria. Una vez sucede esto, se puede observar que el consumo de memoria a lo largo de la ejecución de las pruebas está por debajo de los 200KiB:
+<img width="1363" alt="Screenshot 2024-05-22 at 17 37 53" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/eed93794-b1be-4947-97d1-4f8ff27b18c6">
 
 
 
+
+------
 
 
 ## Pruebas Manuales
@@ -47,8 +80,8 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * Asociar tracks con un album, Asociar tracks con un album, Ingresar a la aplicación como invitado, no se observa la forma de asociar un track, hacer logout, ingresar como coleccionista y asociar un track
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/ETIfqZNOtYhCgQWFd7IuZKMBjdS8N3eiOkEDsUDCH9TUxQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ldzJPI)
 
-* YYY
-* * Video
+* Visualizar el detalle de un coleccionista desde el perfil de visitante y desde el perfil de un coleccionista
+* * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_paradac_uniandes_edu_co/EWPYZb5zA0ZOh76D1ch62iYB_FBtDyiuIRiq7dUhXilZRw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zNuFfA)
 
 * ZZZ
 * * Video
