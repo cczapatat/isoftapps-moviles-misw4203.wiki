@@ -80,7 +80,7 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * Asociar tracks con un album, Asociar tracks con un album, Ingresar a la aplicación como invitado, no se observa la forma de asociar un track, hacer logout, ingresar como coleccionista y asociar un track
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/ETIfqZNOtYhCgQWFd7IuZKMBjdS8N3eiOkEDsUDCH9TUxQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ldzJPI)
 
-* Visualizar el detalle de un coleccionista desde el perfil de visitante y desde el perfil de un coleccionista
+* Visualizar el detalle de una coleccion desde el perfil de visitante y desde el perfil de un coleccionista
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_paradac_uniandes_edu_co/EWPYZb5zA0ZOh76D1ch62iYB_FBtDyiuIRiq7dUhXilZRw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zNuFfA)
 
 * Listar Colecciones y Filtrar
