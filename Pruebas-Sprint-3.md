@@ -1,6 +1,6 @@
 ## Inventario de Pruebas - Sprint 3
 
-Link
+[Link](https://uniandes-my.sharepoint.com/:x:/g/personal/c_zapatat_uniandes_edu_co/EShntGx-5jpOim36RIhsaBIBDd2R7Jq__coHMFL4BaK5gQ?e=NPKb8M)
 
 
 ## Pruebas con Expresso
@@ -83,8 +83,8 @@ Como evidencias de las pruebas manuales se comparten los siguientes enlaces a vi
 * Visualizar el detalle de un coleccionista desde el perfil de visitante y desde el perfil de un coleccionista
 * * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_paradac_uniandes_edu_co/EWPYZb5zA0ZOh76D1ch62iYB_FBtDyiuIRiq7dUhXilZRw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zNuFfA)
 
-* ZZZ
-* * Video
+* Listar Colecciones y Filtrar
+* * [Video](https://www.youtube.com/watch?v=sF7psk404Wk)
 
  
 
