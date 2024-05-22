@@ -48,11 +48,14 @@ Las siguientes imagen muestra las recomendaciones y mejoras que surgieron en cua
 
 ***
 ## Análisis de Accesibilidad a Partir de la ejecución de pruebas exploratorias con Analizador estatico de Codigo Lint
-### Resultados obtenidos antes de la ejecución del sprint en Celular Huawei P30 Pro - Android 11
+### Resultados obtenidos antes de la ejecución del sprint
 Las siguiente imagen muestra las recomendaciones y mejoras que surgieron una vez se hizo la inspeccion del codigo utilizando el analizador estatico lint en android studio: <br>
 
 ![Screenshot 2024-05-15 at 04 51 16](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/3957d263-e9c4-4edb-a06c-5ceb281bd835)
 
+### Resultados obtenidos despúes de la ejecución del sprint
+La siguiente imagen muestra evidencia que no hay más recomendaciones o mejoras que se puedan aplicar sobre el contexto de accesibilidad al usar el analizador estatico de lint en Android Studio: <br>
 
+<img width="1325" alt="image" src="https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/142272491/1cb7dc9f-db66-4980-bf35-612e7b3ca43c">
  
 
