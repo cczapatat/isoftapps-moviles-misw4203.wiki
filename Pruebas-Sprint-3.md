@@ -1,11 +1,10 @@
 ## Inventario de Pruebas - Sprint 3
 
-[Link](https://uniandes-my.sharepoint.com/:x:/g/personal/c_zapatat_uniandes_edu_co/EShntGx-5jpOim36RIhsaBIBDd2R7Jq__coHMFL4BaK5gQ?e=NPKb8M)
-
+[Link](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15427221/inventario-pruebas-entrega3.pdf)
 
 ## Pruebas con Expresso
 
-Estás pruebas se construyeron usando Expresso en Android para observar los archivos puede ir al siguiente enlace: Link
+Estás pruebas se construyeron usando Expresso en Android para observar los archivos puede ir al siguiente enlace: [Link](https://github.com/cczapatat/isoftapps-moviles-misw4203/tree/main/app/src/androidTest/java/miso4203/mobile/app/vinilos)
 
 ## Pruebas de Reconocimiento con  TestLab
 
