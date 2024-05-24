@@ -30,7 +30,7 @@
    ### Sprint 3
    * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
    * [Velocidad Sprint 2](Velocidad-Sprint-2)
-   * [Sprint 3 Planeacion](Sprint-3-Planeación)
+   * [Sprint 3 Planeacion y Videos de Reuniones](Sprint-3-Planeación)
    * [Diseño Arquitectonico](Diseño-Arquitectonico-Sprint-3)
    * [Estrategia de Pruebas Sprint 3](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15382899/estrategia.pruebas.sprint.3.pdf)
    * [Pruebas Sprint 3](Pruebas-Sprint-3)
