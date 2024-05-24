@@ -1,4 +1,4 @@
-# Micro-Optimizaciones Sprint 3
+# Micro Optimizaciones y Prevencion de ANRs Sprint 3
 ***
 
 Adicional a las implementaciones y micro-optimizaciones realizadas en la entrega 2 ([link](https://github.com/cczapatat/isoftapps-moviles-misw4203/wiki/Micro%E2%80%90Optimizaciones-Sprint-2)), las siguientes fueron las micro-optimizaciones realizadas durante el desarrollo de las historias de usuario del Sprint 3: 
@@ -27,9 +27,3 @@ Como se puede observar en la anterior imagen para un mejor performance de la app
 Como se puede observar en la anterior imagen en el **CollectorDetailRepository** se hace la implementacion de la funcion **isInternetAvailable** con el objetivo de identificar si en el momento en que es invocada la funcion el dispositivo tiene acceso a internet o no para saber cual va a ser la fuente de la cual se van a obtener los datos. En caso de que haya tal conexion a internet, se invocará el llamado al servicio. De lo contrario se invocara a la funcion **getAll** del objeto *collectorAlbumDao* para retornar y por ende mostrar visualmente dicha data y de esta forma afectar lo menor posible la experiencia del usuario y garantizar el correcto funcionamiento del APP cuando no se tiene acceso a internet. 
 <br>
 ***
-
-
-# Como Evitar 
-***
-
-* Utilizamos en el Network Service Adaptarte a traves de la libreria Volley se hace uso de corrutinas con el objetivo de: 
