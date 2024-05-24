@@ -4,7 +4,7 @@
 Adicional a las implementaciones y micro-optimizaciones realizadas en la entrega 2 ([link](https://github.com/cczapatat/isoftapps-moviles-misw4203/wiki/Micro%E2%80%90Optimizaciones-Sprint-2)), las siguientes fueron las micro-optimizaciones realizadas durante el desarrollo de las historias de usuario del Sprint 3: 
 ***
 
-## Uso de Corrutinas para no bloquear el hilo principal
+## Uso de Corrutinas para no bloquear el hilo principal y evitar ANRs
 
 ![Screenshot 2024-05-22 at 23 20 15](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/992e584f-9b35-467f-90c1-6a04ac6fea21)
 
@@ -12,7 +12,7 @@ Como se puede observar en la anterior imagen en el **NetworkServiceAdaptar** hac
 <br>
 ***
 
-## Persistencia de Datos en BD Local Room en el App
+## Persistencia de Datos en BD Local Room en el App para mejorar el Desempeño
 
 ![Screenshot 2024-05-22 at 23 31 27](https://github.com/cczapatat/isoftapps-moviles-misw4203/assets/140226923/bfc4144c-05f6-4fc8-972d-9a355f0d65f3)
 
@@ -28,3 +28,8 @@ Como se puede observar en la anterior imagen en el **CollectorDetailRepository**
 <br>
 ***
 
+
+# Como Evitar 
+***
+
+* Utilizamos en el Network Service Adaptarte a traves de la libreria Volley se hace uso de corrutinas con el objetivo de: 
