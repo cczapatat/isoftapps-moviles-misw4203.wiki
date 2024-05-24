@@ -35,7 +35,7 @@
    * [Estrategia de Pruebas Sprint 3](https://github.com/cczapatat/isoftapps-moviles-misw4203/files/15382899/estrategia.pruebas.sprint.3.pdf)
    * [Pruebas Sprint 3](Pruebas-Sprint-3)
    * [APK Sprint 3](https://github.com/cczapatat/isoftapps-moviles-misw4203/blob/main/apks/milestones/iteracion3/app-vinilos-pre-entrega-sprint-3.apk)
-   * [Micro-Optimizaciones](Micro‐Optimizaciones-Sprint-3)
+   * [Micro-Optimizaciones y Prevencion de ANRs](Micro‐Optimizaciones--y-Prevencion-de-ANRs-Sprint-3)
    * [Perfilamiento de la APP Sprint 3](Perfilamiento-de-la-App-Finalizando-desarrollo-del-Sprint-3)
    * [Analisis de Accesibilidad](Analisis-de-accesibilidad)
    #### 
