@@ -45,6 +45,7 @@
    * [Release/V1.0.0 (Entrega Sprint 1)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v1.0.0)
    * [Release/v1.0.2 (Avance Sprint 2)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v1.0.2)
    * [Release/v2.0.0 (Entrega Sprint 2)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v2.0.0) 
-   * [Release/v2.0.3 (Avance Sprint 3)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v2.0.3) 
+   * [Release/v2.0.3 (Avance Sprint 3)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v2.0.3)
+   * [Release/v3.0.0 (Entrega Sprint 3)](https://github.com/cczapatat/isoftapps-moviles-misw4203/releases/tag/v3.0.0)
    #### 
 ----------
